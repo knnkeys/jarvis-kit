@@ -27,7 +27,7 @@ class Bridge(QObject):
     def __init__(self, cfg: dict):
         super().__init__()
         self.cfg, self.chat = cfg, Chat(cfg, lambda: widgets.shared(self.state["cards"]))
-        self.lang = "tr" if cfg.get("language", "").lower().startswith(("tr", "tür")) else "en"
+        self.lang = "tr" if cfg.get("language", "").lower().startswith(("tr", "tur", "tür")) else "en"
         self.state = {"mode": "idle", "heard": "", "answer": "", "level": 0., "cards": []}
         self.stop, self.closing = threading.Event(), threading.Event()
         self.incoming.connect(self._update)
