@@ -14,7 +14,7 @@ cd jarvis-kit
 ./install.sh
 ```
 
-Kurulum İngilizce birkaç soru sorar: asistanın adı, senin adın, cevap dili, sağlayıcı, API anahtarın ve model. Kaydetmeden önce bağlantıyı dener. Her şeyi ev klasörüne kurar, root yetkisi istemez. Türkçe cevap ve Türkçe ekran için dil sorusuna `Turkish` yaz.
+Kurulum İngilizce birkaç soru sorar: asistanın adı, senin adın, cevap dili, sağlayıcı, API anahtarın ve model. Kaydetmeden önce bağlantıyı dener. Her şeyi ev klasörüne kurar, root yetkisi istemez. Ekran isteğe bağlıdır ve yaklaşık 260 MB yer tutar. Türkçe cevap ve Türkçe ekran için dil sorusuna `Turkish` yaz.
 
 Gerekenler: masaüstü olan bir Linux, Python 3.10 ya da yenisi, ses için `pulseaudio-utils`. Debian ve Ubuntu'da: `sudo apt install python3-venv pulseaudio-utils`
 

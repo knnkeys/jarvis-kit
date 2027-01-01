@@ -14,7 +14,7 @@ cd jarvis-kit
 ./install.sh
 ```
 
-The installer asks a few questions: the name of the assistant, your name, the language, the provider, your API key and the model. It tests the connection before saving. It installs into your home folder and never needs root.
+The installer asks a few questions: the name of the assistant, your name, the language, the provider, your API key and the model. It tests the connection before saving. It installs into your home folder and never needs root. The screen is optional and takes about 260 MB.
 
 You need Linux with a desktop, Python 3.10 or newer, and `pulseaudio-utils` for sound. On Debian and Ubuntu: `sudo apt install python3-venv pulseaudio-utils`
 
